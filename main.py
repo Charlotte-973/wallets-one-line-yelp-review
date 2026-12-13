@@ -5,6 +5,7 @@ Writes one line (<=199 characters) to $MAKEFUN_OUTPUT_DIR/entry.txt,
 defaulting to /output/entry.txt. Stdlib only, deterministic.
 """
 
+# Two stars, fond but put-upon: specifics up front, sting saved for last.
 import os
 
 LINE = (
